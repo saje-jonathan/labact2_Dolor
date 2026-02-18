@@ -1,0 +1,50 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background-color: #f4f4f4;
+background-image: image()
+}
+nav {
+background-color: #29c8e1ee;
+padding: 15px;
+text-align: center;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 15px;
+}
+nav a:hover {
+color: black;
+}
+p {
+text-align: center;
+font-size: 18px;
+color: rgb(191, 0, 255);
+}
+.gallery {
+text-align: center;
+margin: 20px;
+}
+
+.gallery img{
+width: 200px;
+height: 200px;
+ transition: transform 0.3s ease; 
+cursor: pointer
+}
+
+.gallery img:hover {
+box-shadow: 0 10px 20px blue;
+transform: scale(1.1);
+}
+
+
+
+
+footer{
+margin-top: 27.5%;
+width: 99%;
+height: 20px;
+background-color: #29c8e1ee;
+}
